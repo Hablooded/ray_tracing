@@ -1,16 +1,15 @@
 #include <iostream>
 
-extern int add(int, int);
+extern void init();
+extern void update();
+
+
 
 int main() {
-    std::cout << "Hello, World!" << std::endl;
 
-    std::cout << "add(3, 4) = " << add(3, 4) << std::endl;
-    return 0;
-}
+init();
+update();
 
 
-
-int add(int a, int b) {
-    return a + b;
+return 0;
 }
